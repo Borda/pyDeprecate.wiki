@@ -1,1 +1,1 @@
-Welcome to the pyDeprecate wiki!
+https://github.com/user-attachments/assets/653658bd-6a90-4389-9a24-a3a1d1cfe72d
