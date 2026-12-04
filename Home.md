@@ -5,4 +5,4 @@
 
 ## Video - `pydeprecate_explainer`
 
-https://github.com/user-attachments/assets/653658bd-6a90-4389-9a24-a3a1d1cfe72d
+https://github.com/user-attachments/assets/5c1807a7-6a66-4c63-91e1-b3086a4c818b
